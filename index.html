@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+ 
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Inicio</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+    /* Navbar oscura: letras blancas y hover más claro */
+    .navbar-custom,
+    .navbar-custom[data-bs-theme="dark"] {
+      background-color: #3C4044;
+      --bs-navbar-color: #ffffff;
+      --bs-navbar-hover-color: #ffffff;
+      --bs-navbar-active-color: #ffffff;
+      --bs-navbar-brand-color: #ffffff;
+      --bs-navbar-brand-hover-color: #ffffff;
+    }
+ 
+    .navbar-custom .nav-link:hover,
+    .navbar-custom .nav-link:focus {
+      background-color: rgba(255, 255, 255, .15);
+      border-radius: .375rem;
+    }
+ 
+    /* Fondo de la página */
+    body {
+      background-color: #FD7B41;
+    }
+ 
+    /* Cabecero */
+    .page-header {
+      background-color: #EDBF9B;
+    }
+ 
+    /* Columnas laterales reservadas para uso futuro */
+    .sidebar-slot {
+      min-height: 300px;
+    }
+  </style>
+</head>
+ 
+<body class="d-flex flex-column min-vh-100">
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Blog</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="AboutUsPage.html">Acerca de Nosotros</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ContactUsPage.html">Contactanos</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+ 
+  <main class="container-fluid py-4">
+    <div class="row g-4">
+ 
+      <!-- COLUMNA IZQUIERDA: reservada para publicidad (vacía) -->
+      <aside class="col-12 col-lg-2">
+        <div class="sidebar-slot border rounded bg-light d-flex align-items-center justify-content-center text-muted small" id="adSlot">
+          <!-- Espacio reservado para publicidad -->
+          Publicidad
+        </div>
+      </aside>
+ 
+      <!-- COLUMNA CENTRAL: contenido -->
+      <section class="col-12 col-lg-8">
+        <div class="page-header p-4 mb-4 rounded-3">
+          <h1 class="display-5">Bienvenido al Blog de Generation CH70</h1>
+          <p class="lead mb-0">Un espacio para escribir sobre tecnología, diseño web y todo lo que aprendemos en el camino.</p>
+        </div>
+ 
+        <article class="mb-4">
+          <h2 class="h4">Lorem ipsum: nuestro primer artículo</h2>
+          <p class="text-muted small">Publicado el 12 de agosto de 2026 &middot; por Uriel</p>
+          <img src="https://picsum.photos/id/180/1200/500" class="img-fluid rounded mb-3" alt="Espacio de trabajo con una computadora portátil">
+          <p>
+            Java FullStack es un lenguaje de programación versátil y es uno de los más usados como columna vertebral 
+            de muchas aplicaciones, tanto web, como independientes. Es conocido por su portabilidad, características 
+            de seguridad y robustez, lo que lo convierte en el favorito de muchas empresas.
+          </p>
+          <p>
+            Este programa te prepara para convertirte en Desarrollador/a Java full stack Jr y utilizar conocimientos 
+            de la pila completa de desarrollo de software, combinados con la experiencia en Java, para crear soluciones 
+            de software completas y eficaces. Al ser un papel polifacético, puedes dedicarte al diseño de interfaces de usuario, desarrollo del back-end, gestión de bases de datos, integración, pruebas y depuración o despliegue de aplicaciones.
+          </p>
+        </article>
+ 
+        <article class="mb-4">
+          <h2 class="h4">Video destacado</h2>
+          <div class="ratio ratio-16x9 mb-3">
+            <video class="rounded" controls poster="https://www.youtube.com/channel/UCymvFPf6ZzzwqKeiJ576Uag">
+              <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+              Tu navegador no soporta el elemento de video.
+            </video>
+          </div>
+          <p>
+            Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
+            numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.
+          </p>
+        </article>
+ 
+        <h2 class="h4 mb-3">Últimas entradas</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4 mb-4">
+          <div class="col">
+            <div class="card h-100">
+              <img src="https://picsum.photos/id/1015/600/400" class="card-img-top" alt="Río entre montañas">
+              <div class="card-body">
+                <h3 class="card-title h6">At vero eos et accusamus</h3>
+                <p class="card-text small">Et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti.</p>
+              </div>
+              <div class="card-footer bg-transparent"><a href="#" class="btn btn-sm btn-outline-dark">Leer más</a></div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="https://picsum.photos/id/1016/600/400" class="card-img-top" alt="Paisaje con niebla">
+              <div class="card-body">
+                <h3 class="card-title h6">Temporibus autem quibusdam</h3>
+                <p class="card-text small">Et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae.</p>
+              </div>
+              <div class="card-footer bg-transparent"><a href="#" class="btn btn-sm btn-outline-dark">Leer más</a></div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="https://picsum.photos/id/1018/600/400" class="card-img-top" alt="Montañas al atardecer">
+              <div class="card-body">
+                <h3 class="card-title h6">Nam libero tempore</h3>
+                <p class="card-text small">Cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat.</p>
+              </div>
+              <div class="card-footer bg-transparent"><a href="#" class="btn btn-sm btn-outline-dark">Leer más</a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+ 
+      <!-- COLUMNA DERECHA: reservada para artículos de noticias (vacía) -->
+      <aside class="col-12 col-lg-2">
+        <div class="sidebar-slot border rounded bg-light d-flex align-items-center justify-content-center text-muted small" id="newsSlot">
+          <!-- Espacio reservado para artículos de noticias -->
+          Noticias
+        </div>
+      </aside>
+ 
+    </div>
+  </main>
+ 
+  <footer class="bg-light text-dark border-top mt-auto py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <span class="text-muted">&copy; 2026 Blog. Todos los derechos reservados.</span>
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link px-2 text-dark" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link px-2 text-dark" href="AboutUsPage.html">Acerca de Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link px-2 text-dark" href="ContactUsPage.html">Contactanos</a></li>
+      </ul>
+    </div>
+  </footer>
+ 
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+ 
+</html>
+ 
